@@ -1,0 +1,16 @@
+{
+  "name": "FC 세브란스",
+  "short_name": "FC 세브란스",
+  "description": "연세대 의대 축구부 FC 세브란스",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#132a92",
+  "theme_color": "#132a92",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
